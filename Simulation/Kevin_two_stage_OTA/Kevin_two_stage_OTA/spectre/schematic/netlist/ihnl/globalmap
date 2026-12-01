@@ -1,0 +1,14 @@
+CADENCE IHNL11140
+$model
+Analog_382m/Kevin_two_stage_OTA/schematic Kevin_two_stage_OTA
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+L L
+W W
+vid vid
+VBias VBias
+Vcm Vcm
+$endparam

@@ -1,0 +1,20 @@
+
+// Library name: Analog_382m
+// Cell name: Kevin_two_stage_OTA
+// View name: schematic
+V5 (VBias 0) vsource dc=VBias type=dc
+V4 (V\+ net8) vsource dc=vid type=dc
+V3 (net8 0) vsource dc=Vcm type=dc
+V6 (net1 V\-) vsource dc=vid type=dc
+V0 (net2 0) vsource dc=1.8 type=dc
+V1 (net1 0) vsource dc=Vcm type=dc
+M3 (Vx V\+ net3 0) nch w=30u l=270.00n
+M2 (Vout VBias 0 0) nch w=W l=L
+M1 (net3 VBias 0 0) nch w=30u l=540n
+M0 (net4 V\- net3 0) nch w=30u l=270n
+M6 (Vout V\+ net2 net2) pch w=50u l=270n
+M5 (Vx net4 net2 net2) pch w=30u l=270n
+M4 (net4 net4 net2 net2) pch w=30u l=270n
+R0 (Vout net5) resistor r=500
+C1 (Vout 0) capacitor c=1p
+C0 (net5 V\+) capacitor c=1p

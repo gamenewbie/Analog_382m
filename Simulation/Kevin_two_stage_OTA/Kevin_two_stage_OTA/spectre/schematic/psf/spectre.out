@@ -1,0 +1,86 @@
+
+Spectre (R) Circuit Simulator
+Version 21.1.0.415.isr9 64bit -- 8 Jul 2022
+Copyright (C) 1989-2022 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: kz5348   Host: kamek.ece.utexas.edu   HostID: 9D0A5048   PID: 4044223
+Memory  available: 328.0164 GB  physical: 404.2884 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3900.0] ( 32 ),  2 [3900.0] ( 34 ),  4 [3900.0] ( 36 )
+                 6 [3900.0] ( 38 ),  8 [3900.0] ( 40 ), 10 [3900.0] ( 42 )
+                12 [3900.0] ( 44 ), 14 [3900.0] ( 46 ), 16 [3900.0] ( 48 )
+                18 [3900.0] ( 50 ), 20 [3900.0] ( 52 ), 22 [3900.0] ( 54 )
+                24 [3900.0] ( 56 ), 26 [3900.0] ( 58 ), 28 [3900.0] ( 60 )
+                30 [3900.0] ( 62 )
+        1:       1 [3900.0] ( 33 ),  3 [3900.0] ( 35 ),  5 [3900.0] ( 37 )
+                 7 [3900.0] ( 39 ),  9 [3900.0] ( 41 ), 11 [3900.0] ( 43 )
+                13 [3900.0] ( 45 ), 15 [3900.0] ( 47 ), 17 [3900.0] ( 49 )
+                19 [3900.0] ( 51 ), 21 [3900.0] ( 53 ), 23 [3900.0] ( 55 )
+                25 [3900.0] ( 57 ), 27 [3900.0] ( 59 ), 29 [3900.0] ( 61 )
+                31 [3900.0] ( 63 )
+        
+System load averages (1min, 5min, 15min) : 0.8 %, 1.3 %, 1.2 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on kamek.ece.utexas.edu at 1:09:20 PM, Fri Nov 27, 2026 (process id: 4044223).
+Current working directory: /home/ecelrc/students/kz5348/Analog_382m/Simulation/Kevin_two_stage_OTA/Kevin_two_stage_OTA/spectre/schematic/netlist
+Command line:
+    /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/bin/spectre  \
+        -64 input.scs +escchars +log ../psf/spectre.out -format psfxl  \
+        -raw ../psf +aps +lqtimeout 900 -maxw 5 -maxn 5 -env ade
+
+Licensing Information:
+[13:09:21.446337] Configured Lic search path (21.01-s002): /usr/local/packages/cadence_2022/license.dat
+
+Licensing Information:
+[13:09:21.492827] Periodic Lic check successful
+
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libphilips_o_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/ecelrc/students/kz5348/Analog_382m/Simulation/Kevin_two_stage_OTA/Kevin_two_stage_OTA/spectre/schematic/netlist/input.scs
+Reading file:  /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/ecelrc/students/kz5348/Analog_382m/Analog_382m/Modelfile_180n.scs
+Time for NDB Parsing: CPU = 88.799 ms, elapsed = 685.855 ms.
+Time accumulated: CPU = 144.326 ms, elapsed = 685.857 ms.
+Peak resident memory used = 108 Mbytes.
+
+Time for Elaboration: CPU = 14.079 ms, elapsed = 14.3631 ms.
+Time accumulated: CPU = 158.486 ms, elapsed = 700.3 ms.
+Peak resident memory used = 116 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+Time for EDB Visiting: CPU = 550 us, elapsed = 555.038 us.
+Time accumulated: CPU = 159.12 ms, elapsed = 700.938 ms.
+Peak resident memory used = 116 Mbytes.
+
+
+Error found by spectre during initial setup.
+    ERROR (CMI-2213): M2: The effective length is less than or equal to zero becasue the value of one or more parameters related to effective length is less than or equal to zero. Check and update the length-related instance and model parameters, designs, and terminal bias and rerun the simulation.
+
+Licensing Information:
+Lic Summary:
+[13:09:21.027146] Cdslmd servers:/usr/local/packages/cadence_2022/license.dat
+[13:09:21.027170] Feature usage summary:
+[13:09:21.027170] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (1:09:21 PM, Fri Nov 27, 2026):
+Time used: CPU = 160 ms, elapsed = 702 ms, util. = 22.8%.
+Time spent in licensing: elapsed = 319 ms, percentage of total = 45.5%.
+Peak memory used = 118 Mbytes.
+Simulation started at: 1:09:20 PM, Fri Nov 27, 2026, ended at: 1:09:21 PM, Fri Nov 27, 2026, with elapsed time (wall clock): 702 ms.
+spectre completes with 1 error, 0 warnings, and 1 notice.
+spectre terminated prematurely due to fatal error.

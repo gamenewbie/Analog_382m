@@ -1,0 +1,48 @@
+// Generated for: spectre
+// Generated on: Nov 27 16:25:07 2026
+// Design library name: Analog_382m
+// Design cell name: Kevin_two_stage_OTA
+// Design view name: schematic
+simulator lang=spectre
+global 0
+parameters vid=-8.228u VBias=0.65 Vcm=0.9 W=22.5u L=450n
+include "/home/ecelrc/students/kz5348/Analog_382m/Analog_382m/Modelfile_180n.scs"
+
+// Library name: Analog_382m
+// Cell name: Kevin_two_stage_OTA
+// View name: schematic
+V5 (VBias 0) vsource dc=VBias type=dc
+V4 (V\+ net8) vsource dc=vid mag=0 type=dc
+V3 (net8 0) vsource dc=Vcm mag=0 type=dc
+V6 (net1 V\-) vsource dc=vid mag=0 type=dc
+V0 (net2 0) vsource dc=1.8 mag=0 type=dc
+V1 (net1 0) vsource dc=Vcm mag=0 type=dc
+M3 (Vx V\+ net3 0) nch w=30u l=270.00n
+M2 (Vout VBias 0 0) nch w=W l=L
+M1 (net3 VBias 0 0) nch w=30u l=540n
+M0 (net4 V\- net3 0) nch w=30u l=270n
+M6 (Vout Vx net2 net2) pch w=50u l=270n
+M5 (Vx net4 net2 net2) pch w=30u l=270n
+M4 (net4 net4 net2 net2) pch w=30u l=270n
+R0 (Vout net5) resistor r=500
+C1 (Vout 0) capacitor c=1p
+C0 (net5 Vx) capacitor c=1p
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+dc dc param=vid start=-500u stop=500u step=0.5u oppoint=rawfile \
+    maxiters=150 maxsteps=10000 annotate=status
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save M1:s M1:g M1:b M1:d M6:s M6:g M6:b M6:d M5:s M5:g M5:b M5:d V\+ V\- \
+    Vout Vx 
+save M1:vdsat M1:vds M1:id M3:id M6:gds M6:gm M6:vdsat M6:vds M6:id M0:id \
+    M2:rout M2:vdsat M2:vds M2:id 
+saveOptions options save=allpub

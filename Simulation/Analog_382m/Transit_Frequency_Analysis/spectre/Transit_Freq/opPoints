@@ -29,8 +29,141 @@ tmp1 = (ncons nil)
 tmp1->index = 2
 tmp1->inLastSet = nil
 tmp1->fullName = "/M1"
-tmp1->opPoints = "cdb cgd id vth vgs gds gm cgg"
+tmp1->opPoints = "vdsat vds cdb cgd id vth vgs gds gm cgg"
 tmp1->cellName = "pmos4"
+tmp1->libName = nil
+tmp1->plotOp = nil
+tmp1->saveOp = 't
+list(tmp1)
+)
+_opPointKeepList = nconc( _opPointKeepList savedComponent) 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOpPointStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->index = 3
+tmp1->inLastSet = nil
+tmp1->fullName = "/M2"
+tmp1->opPoints = "cdb cgd id vth vgs gds gm cgg"
+tmp1->cellName = "nmos4"
+tmp1->libName = nil
+tmp1->plotOp = nil
+tmp1->saveOp = 't
+list(tmp1)
+)
+_opPointKeepList = nconc( _opPointKeepList savedComponent) 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOpPointStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->index = 4
+tmp1->inLastSet = nil
+tmp1->fullName = "/M3"
+tmp1->opPoints = "cdb cgd id vth vgs gds gm cgg"
+tmp1->cellName = "nmos4"
+tmp1->libName = nil
+tmp1->plotOp = nil
+tmp1->saveOp = 't
+list(tmp1)
+)
+_opPointKeepList = nconc( _opPointKeepList savedComponent) 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOpPointStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->index = 5
+tmp1->inLastSet = nil
+tmp1->fullName = "/V5"
+tmp1->opPoints = nil
+tmp1->cellName = "vdc"
+tmp1->libName = nil
+tmp1->plotOp = nil
+tmp1->saveOp = 't
+list(tmp1)
+)
+_opPointKeepList = nconc( _opPointKeepList savedComponent) 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOpPointStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->index = 6
+tmp1->inLastSet = nil
+tmp1->fullName = "/I2"
+tmp1->opPoints = nil
+tmp1->cellName = "gnd"
+tmp1->libName = nil
+tmp1->plotOp = nil
+tmp1->saveOp = 't
+list(tmp1)
+)
+_opPointKeepList = nconc( _opPointKeepList savedComponent) 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOpPointStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->index = 7
+tmp1->inLastSet = nil
+tmp1->fullName = "/I3"
+tmp1->opPoints = nil
+tmp1->cellName = "gnd"
+tmp1->libName = nil
+tmp1->plotOp = nil
+tmp1->saveOp = 't
+list(tmp1)
+)
+_opPointKeepList = nconc( _opPointKeepList savedComponent) 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOpPointStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->index = 8
+tmp1->inLastSet = nil
+tmp1->fullName = "/I4"
+tmp1->opPoints = nil
+tmp1->cellName = "gnd"
+tmp1->libName = nil
+tmp1->plotOp = nil
+tmp1->saveOp = 't
+list(tmp1)
+)
+_opPointKeepList = nconc( _opPointKeepList savedComponent) 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOpPointStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->index = 9
+tmp1->inLastSet = nil
+tmp1->fullName = "/M4"
+tmp1->opPoints = "vgs"
+tmp1->cellName = nil
 tmp1->libName = nil
 tmp1->plotOp = nil
 tmp1->saveOp = 't

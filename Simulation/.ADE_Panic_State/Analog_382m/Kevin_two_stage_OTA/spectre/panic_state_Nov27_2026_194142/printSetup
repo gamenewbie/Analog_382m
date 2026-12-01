@@ -1,0 +1,239 @@
+'(nil version 1.0 bBox ((0 852) (512 1440)))
+(unless printInfoDpl
+printInfoDpl = (ncons nil)
+)
+(unless printInfoDpl->expTable
+printInfoDpl->expTable = (ncons nil)
+)
+printInfoDpl->expTable->waves = (let
+(tmp1)
+tmp1 = nil
+list(tmp1)
+)
+printInfoDpl->expTable->origWaves = (let
+(tmp1)
+tmp1 = nil
+list(tmp1)
+)
+printInfoDpl->expTable->expressions = (let
+(tmp1)
+tmp1 = "OP(\"/M3\" \"??\")"
+list(tmp1)
+)
+printInfoDpl->expTable->aliases = (let
+(tmp1)
+tmp1 = "OP(\"/M3\" \"??\")"
+list(tmp1)
+)
+(unless printInfoDpl->optionDpl
+printInfoDpl->optionDpl = (ncons nil)
+)
+printInfoDpl->optionDpl->format = 'suffix
+printInfoDpl->optionDpl->numSigDigits = 4
+printInfoDpl->optionDpl->linLog = "Linear"
+printInfoDpl->optionDpl->from = nil
+printInfoDpl->optionDpl->to = nil
+printInfoDpl->optionDpl->step = nil
+(unless printInfoDpl->printOptions
+printInfoDpl->printOptions = (ncons nil)
+)
+printInfoDpl->printType = "simple wave"
+printInfoDpl->origStrList = (let
+(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20 tmp21 tmp22 tmp23 tmp24 tmp25 tmp26 tmp27 tmp28 tmp29 tmp30 tmp31 tmp32 tmp33 tmp34 tmp35 tmp36 tmp37 tmp38 tmp39 tmp40 tmp41 tmp42 tmp43 tmp44 tmp45 tmp46 tmp47 tmp48 tmp49 tmp50 tmp51 tmp52 tmp53 tmp54 tmp55 tmp56 tmp57 tmp58 tmp59 tmp60 tmp61 tmp62 tmp63 tmp64 tmp65 tmp66 tmp67 tmp68 tmp69 tmp70 tmp71 tmp72 tmp73 tmp74 tmp75 tmp76 tmp77 tmp78 tmp79 tmp80 tmp81 tmp82 tmp83 tmp84 tmp85 tmp86 tmp87 tmp88 tmp89 tmp90 tmp91 tmp92 tmp93 tmp94 tmp95 tmp96 tmp97 tmp98 tmp99 tmp100 tmp101 tmp102)
+tmp1 = "signal            OP(\"/M3\" \"??\")"
+tmp2 = "beff                 48.36m         "
+tmp3 = "betaeff              38m            "
+tmp4 = "cbb                  14.04f         "
+tmp5 = "cbd                 -93.37a         "
+tmp6 = "cbdbi               -93.37a         "
+tmp7 = "cbg                 -11.08f         "
+tmp8 = "cbs                  -2.871f        "
+tmp9 = "cbsbi                -2.871f        "
+tmp10 = "cdb                  -4.618f        "
+tmp11 = "cdd                  24.02f         "
+tmp12 = "cddbi              -156.5a          "
+tmp13 = "cdg                 -42.52f         "
+tmp14 = "cds                  23.12f         "
+tmp15 = "cgb                  -4.808f        "
+tmp16 = "cgbovl              236z            "
+tmp17 = "cgd                 -23.77f         "
+tmp18 = "cgdbi               406.4a          "
+tmp19 = "cgdovl               24.17f         "
+tmp20 = "cgg                  96.12f         "
+tmp21 = "cggbi                47.78f         "
+tmp22 = "cgs                 -67.55f         "
+tmp23 = "cgsbi               -43.37f         "
+tmp24 = "cgsovl               24.17f         "
+tmp25 = "cjd                   0             "
+tmp26 = "cjs                   0             "
+tmp27 = "csb                  -4.618f        "
+tmp28 = "csd                -156.5a          "
+tmp29 = "csg                 -42.52f         "
+tmp30 = "css                  47.29f         "
+tmp31 = "cssbi                23.12f         "
+tmp32 = "ft                    NaN           "
+tmp33 = "fug                   3.992G        "
+tmp34 = "gbd                   0             "
+tmp35 = "gbs                   0             "
+tmp36 = "gds                  38.07u         "
+tmp37 = "gm                    2.411m        "
+tmp38 = "gmb                 560.6u          "
+tmp39 = "gmbs                560.6u          "
+tmp40 = "gmoverid             17.05          "
+tmp41 = "i1                  141.4u          "
+tmp42 = "i3                 -141.4u          "
+tmp43 = "i4                  -20f            "
+tmp44 = "ib                    NaN           "
+tmp45 = "ibd                 -10f            "
+tmp46 = "ibe                  -1.441p        "
+tmp47 = "ibs                 -10f            "
+tmp48 = "ibulk               -20f            "
+tmp49 = "id                  141.4u          "
+tmp50 = "idb                  10f            "
+tmp51 = "ide                 141.4u          "
+tmp52 = "ids                 141.4u          "
+tmp53 = "ig                    NaN           "
+tmp54 = "igb                   0             "
+tmp55 = "igcd                  0             "
+tmp56 = "igcs                  0             "
+tmp57 = "igd                   0             "
+tmp58 = "ige                   0             "
+tmp59 = "igidl                 0             "
+tmp60 = "igisl                 0             "
+tmp61 = "igs                   0             "
+tmp62 = "is                 -141.4u          "
+tmp63 = "isb                  10f            "
+tmp64 = "ise                 141.4u          "
+tmp65 = "isub                  0             "
+tmp66 = "pwr                 123.3u          "
+tmp67 = "qb                  -38.06f         "
+tmp68 = "qbd                   0             "
+tmp69 = "qbi                 -38.06f         "
+tmp70 = "qbs                   0             "
+tmp71 = "qd                    4.336f        "
+tmp72 = "qdi                  -1.632f        "
+tmp73 = "qg                   50.47f         "
+tmp74 = "qgi                  41.32f         "
+tmp75 = "qinv                  2.217m        "
+tmp76 = "qsi                  -1.632f        "
+tmp77 = "qsrco               -16.75f         "
+tmp78 = "region                2             "
+tmp79 = "reversed              0             "
+tmp80 = "ron                   6.171K        "
+tmp81 = "rout                 26.27K         "
+tmp82 = "self_gain            63.34          "
+tmp83 = "tk                    NaN           "
+tmp84 = "trise                 NaN           "
+tmp85 = "ueff                 34.63m         "
+tmp86 = "vbs                -274.5m          "
+tmp87 = "vdb                   1.147         "
+tmp88 = "vds                 872.4m          "
+tmp89 = "vdsat                89.33m         "
+tmp90 = "vdsat_marg            NaN           "
+tmp91 = "vdss                 89.33m         "
+tmp92 = "vearly                3.714         "
+tmp93 = "vfbeff             -937.6m          "
+tmp94 = "vgb                 900m            "
+tmp95 = "vgd                -246.9m          "
+tmp96 = "vgs                 625.5m          "
+tmp97 = "vgsteff              72.35m         "
+tmp98 = "vgt                  76.47m         "
+tmp99 = "vsat_marg           783.1m          "
+tmp100 = "vsb                 274.5m          "
+tmp101 = "vth                 549m            "
+tmp102 = "vth_drive             NaN           "
+list(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20 tmp21 tmp22 tmp23 tmp24 tmp25 tmp26 tmp27 tmp28 tmp29 tmp30 tmp31 tmp32 tmp33 tmp34 tmp35 tmp36 tmp37 tmp38 tmp39 tmp40 tmp41 tmp42 tmp43 tmp44 tmp45 tmp46 tmp47 tmp48 tmp49 tmp50 tmp51 tmp52 tmp53 tmp54 tmp55 tmp56 tmp57 tmp58 tmp59 tmp60 tmp61 tmp62 tmp63 tmp64 tmp65 tmp66 tmp67 tmp68 tmp69 tmp70 tmp71 tmp72 tmp73 tmp74 tmp75 tmp76 tmp77 tmp78 tmp79 tmp80 tmp81 tmp82 tmp83 tmp84 tmp85 tmp86 tmp87 tmp88 tmp89 tmp90 tmp91 tmp92 tmp93 tmp94 tmp95 tmp96 tmp97 tmp98 tmp99 tmp100 tmp101 tmp102)
+)
+printInfoDpl->title = nil
+printInfoDpl->xCol = nil
+printInfoDpl->width = 14
+printInfoDpl->numSpaces = 4
+printInfoDpl->noMerge = nil
+printInfoDpl->resultsDir = nil
+printInfoDpl->resultName = nil
+printInfoDpl->unitList = (let
+(tmp1 tmp2)
+tmp1 = ""
+tmp2 = ""
+list(tmp1 tmp2)
+)
+printInfoDpl->waveNameList = (let
+(tmp1 tmp2)
+tmp1 = "signal"
+tmp2 = "OP(\"/M3\" \"??\")"
+list(tmp1 tmp2)
+)
+(unless printInfoDpl->context
+printInfoDpl->context = (ncons nil)
+)
+printInfoDpl->context->runObjFile = "runObjFile"
+printInfoDpl->context->netlistDir = "/home/ecelrc/students/kz5348/Analog_382m/Simulation/Kevin_two_stage_OTA/spectre/schematic/netlist"
+printInfoDpl->context->relativeDir = "/home/ecelrc/students/kz5348/Analog_382m/Simulation/Kevin_two_stage_OTA/spectre"
+printInfoDpl->context->dataDir = "/home/ecelrc/students/kz5348/Analog_382m/Simulation/Kevin_two_stage_OTA/spectre/schematic"
+(unless printInfoDpl->context->cache
+printInfoDpl->context->cache = (ncons nil)
+)
+printInfoDpl->context->cache->OP = (let
+(tmp1 tmp2 tmp3)
+tmp1 = (let
+(tmp1 tmp2)
+tmp1 = (let
+(tmp1 tmp2 tmp3)
+tmp1 = "/M3"
+tmp2 = "??"
+tmp3 = "/home/ecelrc/students/kz5348/Analog_382m/Simulation/Kevin_two_stage_OTA/spectre/schematic"
+list(tmp1 tmp2 tmp3)
+)
+tmp2 = nil
+list(tmp1 tmp2)
+)
+tmp2 = (let
+(tmp1 tmp2)
+tmp1 = (let
+(tmp1 tmp2 tmp3)
+tmp1 = "/M6"
+tmp2 = "??"
+tmp3 = "/home/ecelrc/students/kz5348/Analog_382m/Simulation/Kevin_two_stage_OTA/spectre/schematic"
+list(tmp1 tmp2 tmp3)
+)
+tmp2 = nil
+list(tmp1 tmp2)
+)
+tmp3 = (let
+(tmp1 tmp2)
+tmp1 = 'time
+tmp2 = 1795818309
+list(tmp1 tmp2)
+)
+list(tmp1 tmp2 tmp3)
+)
+printInfoDpl->context->cache->opPointDevices = (let
+(tmp1 tmp2 tmp3)
+tmp1 = (let
+(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16)
+tmp1 = "V4"
+tmp2 = "V3"
+tmp3 = "V6"
+tmp4 = "V1"
+tmp5 = "V0"
+tmp6 = "M6"
+tmp7 = "V5"
+tmp8 = "R0"
+tmp9 = "M0"
+tmp10 = "M5"
+tmp11 = "M4"
+tmp12 = "C1"
+tmp13 = "M2"
+tmp14 = "M3"
+tmp15 = "M1"
+tmp16 = "C0"
+list(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16)
+)
+tmp2 = 1795818309
+tmp3 = 'OP
+list(tmp1 tmp2 tmp3)
+)
+printInfoDpl->context->simData = nil
+printInfoDpl->context->simulator = "spectre"
+printInfoDpl->realExpList = nil
+printInfoDpl->saveLoadFile = "/home/ecelrc/students/kz5348/Analog_382m/Simulation/.ADE_Panic_State/Analog_382m/Kevin_two_stage_OTA/spectre/panic_state_Nov27_2026_194142/printSetup"
