@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("Analog_382m" "Alex_two_stage_OTA" "schematic" "spectre")
+descriptionText = "Run DC sim(green button), no need for parametric. Gives M5 id vs W5, pick W5 that gives the current you want (for ex I used W5 that gave 140uA for first pass)"

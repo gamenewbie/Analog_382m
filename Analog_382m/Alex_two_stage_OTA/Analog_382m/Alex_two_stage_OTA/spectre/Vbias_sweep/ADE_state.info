@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("Analog_382m" "Alex_two_stage_OTA" "schematic" "spectre")
+descriptionText = "Run DC sim (green button), no need for parametric. The output graph should be M4 id, and you select the Vbias that gives the intended second stage Id (for ex, my first pass found Vbias such that Id = 70u)"
