@@ -74,7 +74,7 @@ analysis(dc fields rangeType) "Start-Stop"
 analysis(dc fields saveOppoint) t
 analysis(dc fields span) ""
 analysis(dc fields start) "-500u"
-analysis(dc fields step) "0.5u"
+analysis(dc fields step) "10u"
 analysis(dc fields stepTypeLin) "Step Size"
 analysis(dc fields stepTypeLog) "Points Per Decade"
 analysis(dc fields stop) "500u"
