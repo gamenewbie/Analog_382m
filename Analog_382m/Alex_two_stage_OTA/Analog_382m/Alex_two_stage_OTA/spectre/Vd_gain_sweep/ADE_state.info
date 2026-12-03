@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("Analog_382m" "Alex_two_stage_OTA" "schematic" "spectre")
+descriptionText = "Run parametric sweep to sweep Vd from -500u to 500u, I've been doing 100 points for rough estimate"

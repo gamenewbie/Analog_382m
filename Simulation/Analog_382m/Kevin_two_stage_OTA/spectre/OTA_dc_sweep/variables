@@ -7,7 +7,7 @@ tmp1 = make_sevVariableStruct()
 tmp1 = (ncons nil)
 )
 tmp1->name = "vid"
-tmp1->expression = "-8.228u"
+tmp1->expression = "0"
 tmp1->index = 1
 (unless tmp2
 tmp2 = make_sevVariableStruct()
@@ -16,7 +16,7 @@ tmp2 = make_sevVariableStruct()
 tmp2 = (ncons nil)
 )
 tmp2->name = "VBias"
-tmp2->expression = "0.65"
+tmp2->expression = "541.2m"
 tmp2->index = 2
 (unless tmp3
 tmp3 = make_sevVariableStruct()
@@ -34,7 +34,7 @@ tmp4 = make_sevVariableStruct()
 tmp4 = (ncons nil)
 )
 tmp4->name = "W"
-tmp4->expression = "22.5u"
+tmp4->expression = "22.13u"
 tmp4->index = 4
 (unless tmp5
 tmp5 = make_sevVariableStruct()
