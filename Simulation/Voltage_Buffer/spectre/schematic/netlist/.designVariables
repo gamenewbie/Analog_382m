@@ -1,0 +1,2 @@
+parameters Rdiv=100k Vref=0.9 Iref=50u l1=780n l3=830n l5=780n l6=780n \
+    vdd=1.8 w1=12.8u w3=89u w5=23.2u w6=11.6u

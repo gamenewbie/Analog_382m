@@ -1,0 +1,21 @@
+CADENCE IHNL11140
+$model
+Analog_382m/Voltage_Buffer/schematic Voltage_Buffer
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+l6 l6
+l1 l1
+vdd vdd
+Vref Vref
+Rdiv Rdiv
+w1 w1
+w3 w3
+l5 l5
+w6 w6
+Iref Iref
+l3 l3
+w5 w5
+$endparam

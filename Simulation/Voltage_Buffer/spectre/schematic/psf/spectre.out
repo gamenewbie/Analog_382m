@@ -1,0 +1,281 @@
+
+Spectre (R) Circuit Simulator
+Version 21.1.0.415.isr9 64bit -- 8 Jul 2022
+Copyright (C) 1989-2022 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: mgc2897   Host: daisy.ece.utexas.edu   HostID: 9D0A4848   PID: 1647485
+Memory  available: 388.7412 GB  physical: 404.2883 GB
+Linux   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+CPU Type: Intel(R) Xeon(R) Gold 5218 CPU @ 2.30GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [3900.0] ( 32 ),  2 [3900.0] ( 34 ),  4 [3900.0] ( 36 )
+                 6 [2490.5] ( 38 ),  8 [3900.0] ( 40 ), 10 [3900.0] ( 42 )
+                12 [3900.0] ( 44 ), 14 [3900.0] ( 46 ), 16 [3900.0] ( 48 )
+                18 [3900.0] ( 50 ), 20 [3900.0] ( 52 ), 22 [3900.0] ( 54 )
+                24 [3900.0] ( 56 ), 26 [3900.0] ( 58 ), 28 [3900.0] ( 60 )
+                30 [3900.0] ( 62 )
+        1:       1 [3900.0] ( 33 ),  3 [3900.0] ( 35 ),  5 [3900.0] ( 37 )
+                 7 [3900.0] ( 39 ),  9 [3900.0] ( 41 ), 11 [3900.0] ( 43 )
+                13 [3900.0] ( 45 ), 15 [3900.0] ( 47 ), 17 [3900.0] ( 49 )
+                19 [3900.0] ( 51 ), 21 [3900.0] ( 53 ), 23 [3900.0] ( 55 )
+                25 [3900.0] ( 57 ), 27 [3900.0] ( 59 ), 29 [3900.0] ( 61 )
+                31 [3900.0] ( 63 )
+        
+System load averages (1min, 5min, 15min) : 0.1 %, 0.1 %, 0.1 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on daisy.ece.utexas.edu at 12:11:46 AM, Thur Dec 3, 2026 (process id: 1647485).
+Current working directory: /home/ecelrc/students/mgc2897/simulation/Voltage_Buffer/spectre/schematic/netlist
+Command line:
+    /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/bin/spectre  \
+        -64 input.scs +escchars +log ../psf/spectre.out -format psfxl  \
+        -raw ../psf +aps +lqtimeout 900 -maxw 5 -maxn 5 -env ade
+
+Licensing Information:
+[00:11:46.446305] Configured Lic search path (21.01-s002): /usr/local/packages/cadence_2022/license.dat
+
+Licensing Information:
+[00:11:46.083987] Periodic Lic check successful
+
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libphilips_o_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/ecelrc/students/mgc2897/simulation/Voltage_Buffer/spectre/schematic/netlist/input.scs
+Reading file:  /usr/local/packages/cadence_2022/SPECTRE211/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/ecelrc/students/mgc2897/ECE382M/Modelfile_180n.scs
+Time for NDB Parsing: CPU = 59.414 ms, elapsed = 336.63 ms.
+Time accumulated: CPU = 110.605 ms, elapsed = 336.631 ms.
+Peak resident memory used = 108 Mbytes.
+
+Time for Elaboration: CPU = 12.402 ms, elapsed = 13.2301 ms.
+Time accumulated: CPU = 123.103 ms, elapsed = 349.957 ms.
+Peak resident memory used = 116 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+Time for EDB Visiting: CPU = 437 us, elapsed = 437.975 us.
+Time accumulated: CPU = 123.625 ms, elapsed = 350.48 ms.
+Peak resident memory used = 116 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 7
+            bsim3v3 6     
+          capacitor 2     
+             iprobe 1     
+            isource 1     
+           resistor 2     
+            vsource 1     
+
+Analysis and control statement inventory:
+               info 6     
+                stb 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 0     
+
+
+Notice from spectre during initial setup.
+    APS enabled.
+
+Time for parsing: CPU = 1.58 ms, elapsed = 2.81715 ms.
+Time accumulated: CPU = 125.262 ms, elapsed = 353.353 ms.
+Peak resident memory used = 118 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+
+**************************************************
+Stability Analysis `stb': freq = (10 mHz -> 1 GHz)
+**************************************************
+DC simulation time: CPU = 234 us, elapsed = 237.942 us.
+    stb: freq = 19.95 mHz   (2.73 %), step = 4.104 mHz    (909 m%)
+    stb: freq = 25.12 mHz   (3.64 %), step = 5.166 mHz    (909 m%)
+    stb: freq = 31.62 mHz   (4.55 %), step = 6.504 mHz    (909 m%)
+    stb: freq = 39.81 mHz   (5.45 %), step = 8.188 mHz    (909 m%)
+    stb: freq = 50.12 mHz   (6.36 %), step = 10.31 mHz    (909 m%)
+    stb: freq = 63.1 mHz    (7.27 %), step = 12.98 mHz    (909 m%)
+    stb: freq = 79.43 mHz   (8.18 %), step = 16.34 mHz    (909 m%)
+    stb: freq = 100 mHz     (9.09 %), step = 20.57 mHz    (909 m%)
+    stb: freq = 125.9 mHz     (10 %), step = 25.89 mHz    (909 m%)
+    stb: freq = 158.5 mHz   (10.9 %), step = 32.6 mHz     (909 m%)
+    stb: freq = 199.5 mHz   (11.8 %), step = 41.04 mHz    (909 m%)
+    stb: freq = 251.2 mHz   (12.7 %), step = 51.66 mHz    (909 m%)
+    stb: freq = 316.2 mHz   (13.6 %), step = 65.04 mHz    (909 m%)
+    stb: freq = 398.1 mHz   (14.5 %), step = 81.88 mHz    (909 m%)
+    stb: freq = 501.2 mHz   (15.5 %), step = 103.1 mHz    (909 m%)
+    stb: freq = 631 mHz     (16.4 %), step = 129.8 mHz    (909 m%)
+    stb: freq = 794.3 mHz   (17.3 %), step = 163.4 mHz    (909 m%)
+    stb: freq = 1 Hz        (18.2 %), step = 205.7 mHz    (909 m%)
+    stb: freq = 1.259 Hz    (19.1 %), step = 258.9 mHz    (909 m%)
+    stb: freq = 1.585 Hz      (20 %), step = 326 mHz      (909 m%)
+    stb: freq = 1.995 Hz    (20.9 %), step = 410.4 mHz    (909 m%)
+    stb: freq = 2.512 Hz    (21.8 %), step = 516.6 mHz    (909 m%)
+    stb: freq = 3.162 Hz    (22.7 %), step = 650.4 mHz    (909 m%)
+    stb: freq = 3.981 Hz    (23.6 %), step = 818.8 mHz    (909 m%)
+    stb: freq = 5.012 Hz    (24.5 %), step = 1.031 Hz     (909 m%)
+    stb: freq = 6.31 Hz     (25.5 %), step = 1.298 Hz     (909 m%)
+    stb: freq = 7.943 Hz    (26.4 %), step = 1.634 Hz     (909 m%)
+    stb: freq = 10 Hz       (27.3 %), step = 2.057 Hz     (909 m%)
+    stb: freq = 12.59 Hz    (28.2 %), step = 2.589 Hz     (909 m%)
+    stb: freq = 15.85 Hz    (29.1 %), step = 3.26 Hz      (909 m%)
+    stb: freq = 19.95 Hz      (30 %), step = 4.104 Hz     (909 m%)
+    stb: freq = 25.12 Hz    (30.9 %), step = 5.166 Hz     (909 m%)
+    stb: freq = 31.62 Hz    (31.8 %), step = 6.504 Hz     (909 m%)
+    stb: freq = 39.81 Hz    (32.7 %), step = 8.188 Hz     (909 m%)
+    stb: freq = 50.12 Hz    (33.6 %), step = 10.31 Hz     (909 m%)
+    stb: freq = 63.1 Hz     (34.5 %), step = 12.98 Hz     (909 m%)
+    stb: freq = 79.43 Hz    (35.5 %), step = 16.34 Hz     (909 m%)
+    stb: freq = 100 Hz      (36.4 %), step = 20.57 Hz     (909 m%)
+    stb: freq = 125.9 Hz    (37.3 %), step = 25.89 Hz     (909 m%)
+    stb: freq = 158.5 Hz    (38.2 %), step = 32.6 Hz      (909 m%)
+    stb: freq = 199.5 Hz    (39.1 %), step = 41.04 Hz     (909 m%)
+    stb: freq = 251.2 Hz      (40 %), step = 51.66 Hz     (909 m%)
+    stb: freq = 316.2 Hz    (40.9 %), step = 65.04 Hz     (909 m%)
+    stb: freq = 398.1 Hz    (41.8 %), step = 81.88 Hz     (909 m%)
+    stb: freq = 501.2 Hz    (42.7 %), step = 103.1 Hz     (909 m%)
+    stb: freq = 631 Hz      (43.6 %), step = 129.8 Hz     (909 m%)
+    stb: freq = 794.3 Hz    (44.5 %), step = 163.4 Hz     (909 m%)
+    stb: freq = 1 kHz       (45.5 %), step = 205.7 Hz     (909 m%)
+    stb: freq = 1.259 kHz   (46.4 %), step = 258.9 Hz     (909 m%)
+    stb: freq = 1.585 kHz   (47.3 %), step = 326 Hz       (909 m%)
+    stb: freq = 1.995 kHz   (48.2 %), step = 410.4 Hz     (909 m%)
+    stb: freq = 2.512 kHz   (49.1 %), step = 516.6 Hz     (909 m%)
+    stb: freq = 3.162 kHz     (50 %), step = 650.4 Hz     (909 m%)
+    stb: freq = 3.981 kHz   (50.9 %), step = 818.8 Hz     (909 m%)
+    stb: freq = 5.012 kHz   (51.8 %), step = 1.031 kHz    (909 m%)
+    stb: freq = 6.31 kHz    (52.7 %), step = 1.298 kHz    (909 m%)
+    stb: freq = 7.943 kHz   (53.6 %), step = 1.634 kHz    (909 m%)
+    stb: freq = 10 kHz      (54.5 %), step = 2.057 kHz    (909 m%)
+    stb: freq = 12.59 kHz   (55.5 %), step = 2.589 kHz    (909 m%)
+    stb: freq = 15.85 kHz   (56.4 %), step = 3.26 kHz     (909 m%)
+    stb: freq = 19.95 kHz   (57.3 %), step = 4.104 kHz    (909 m%)
+    stb: freq = 25.12 kHz   (58.2 %), step = 5.166 kHz    (909 m%)
+    stb: freq = 31.62 kHz   (59.1 %), step = 6.504 kHz    (909 m%)
+    stb: freq = 39.81 kHz     (60 %), step = 8.188 kHz    (909 m%)
+    stb: freq = 50.12 kHz   (60.9 %), step = 10.31 kHz    (909 m%)
+    stb: freq = 63.1 kHz    (61.8 %), step = 12.98 kHz    (909 m%)
+    stb: freq = 79.43 kHz   (62.7 %), step = 16.34 kHz    (909 m%)
+    stb: freq = 100 kHz     (63.6 %), step = 20.57 kHz    (909 m%)
+    stb: freq = 125.9 kHz   (64.5 %), step = 25.89 kHz    (909 m%)
+    stb: freq = 158.5 kHz   (65.5 %), step = 32.6 kHz     (909 m%)
+    stb: freq = 199.5 kHz   (66.4 %), step = 41.04 kHz    (909 m%)
+    stb: freq = 251.2 kHz   (67.3 %), step = 51.66 kHz    (909 m%)
+    stb: freq = 316.2 kHz   (68.2 %), step = 65.04 kHz    (909 m%)
+    stb: freq = 398.1 kHz   (69.1 %), step = 81.88 kHz    (909 m%)
+    stb: freq = 501.2 kHz     (70 %), step = 103.1 kHz    (909 m%)
+    stb: freq = 631 kHz     (70.9 %), step = 129.8 kHz    (909 m%)
+    stb: freq = 794.3 kHz   (71.8 %), step = 163.4 kHz    (909 m%)
+    stb: freq = 1 MHz       (72.7 %), step = 205.7 kHz    (909 m%)
+    stb: freq = 1.259 MHz   (73.6 %), step = 258.9 kHz    (909 m%)
+    stb: freq = 1.585 MHz   (74.5 %), step = 326 kHz      (909 m%)
+    stb: freq = 1.995 MHz   (75.5 %), step = 410.4 kHz    (909 m%)
+    stb: freq = 2.512 MHz   (76.4 %), step = 516.6 kHz    (909 m%)
+    stb: freq = 3.162 MHz   (77.3 %), step = 650.4 kHz    (909 m%)
+    stb: freq = 3.981 MHz   (78.2 %), step = 818.8 kHz    (909 m%)
+    stb: freq = 5.012 MHz   (79.1 %), step = 1.031 MHz    (909 m%)
+    stb: freq = 6.31 MHz      (80 %), step = 1.298 MHz    (909 m%)
+    stb: freq = 7.943 MHz   (80.9 %), step = 1.634 MHz    (909 m%)
+    stb: freq = 10 MHz      (81.8 %), step = 2.057 MHz    (909 m%)
+    stb: freq = 12.59 MHz   (82.7 %), step = 2.589 MHz    (909 m%)
+    stb: freq = 15.85 MHz   (83.6 %), step = 3.26 MHz     (909 m%)
+    stb: freq = 19.95 MHz   (84.5 %), step = 4.104 MHz    (909 m%)
+    stb: freq = 25.12 MHz   (85.5 %), step = 5.166 MHz    (909 m%)
+    stb: freq = 31.62 MHz   (86.4 %), step = 6.504 MHz    (909 m%)
+    stb: freq = 39.81 MHz   (87.3 %), step = 8.188 MHz    (909 m%)
+    stb: freq = 50.12 MHz   (88.2 %), step = 10.31 MHz    (909 m%)
+    stb: freq = 63.1 MHz    (89.1 %), step = 12.98 MHz    (909 m%)
+    stb: freq = 79.43 MHz     (90 %), step = 16.34 MHz    (909 m%)
+    stb: freq = 100 MHz     (90.9 %), step = 20.57 MHz    (909 m%)
+    stb: freq = 125.9 MHz   (91.8 %), step = 25.89 MHz    (909 m%)
+    stb: freq = 158.5 MHz   (92.7 %), step = 32.6 MHz     (909 m%)
+    stb: freq = 199.5 MHz   (93.6 %), step = 41.04 MHz    (909 m%)
+    stb: freq = 251.2 MHz   (94.5 %), step = 51.66 MHz    (909 m%)
+    stb: freq = 316.2 MHz   (95.5 %), step = 65.04 MHz    (909 m%)
+    stb: freq = 398.1 MHz   (96.4 %), step = 81.88 MHz    (909 m%)
+    stb: freq = 501.2 MHz   (97.3 %), step = 103.1 MHz    (909 m%)
+    stb: freq = 631 MHz     (98.2 %), step = 129.8 MHz    (909 m%)
+    stb: freq = 794.3 MHz   (99.1 %), step = 163.4 MHz    (909 m%)
+    stb: freq = 1 GHz        (100 %), step = 205.7 MHz    (909 m%)
+
+Notice from spectre at freq = 1 GHz during STB analysis `stb'.
+    No gain margin. Phase does not reach 0 Deg.
+
+Phase margin = 88.02 Deg at frequency = 9.3138 MHz.
+Accumulated DC solution time =            0 s.
+Intrinsic stb analysis time =              10 ms.
+Total time required for stb analysis `stb': CPU = 3.834 ms, elapsed = 6.14405 ms.
+Time accumulated: CPU = 132.742 ms, elapsed = 363.729 ms.
+Peak resident memory used = 120 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../psf/subckts.info.subckts ...
+Licensing Information:
+Lic Summary:
+[00:11:46.167833] Cdslmd servers:/usr/local/packages/cadence_2022/license.dat
+[00:11:46.167849] Feature usage summary:
+[00:11:46.167850] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (12:11:46 AM, Thur Dec 3, 2026):
+Time used: CPU = 140 ms, elapsed = 383 ms, util. = 36.5%.
+Time spent in licensing: elapsed = 17.5 ms.
+Peak memory used = 123 Mbytes.
+Simulation started at: 12:11:46 AM, Thur Dec 3, 2026, ended at: 12:11:46 AM, Thur Dec 3, 2026, with elapsed time (wall clock): 383 ms.
+spectre completes with 0 errors, 0 warnings, and 5 notices.

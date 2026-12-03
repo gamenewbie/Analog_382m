@@ -1,0 +1,17 @@
+
+// Library name: Analog_382m
+// Cell name: Voltage_Buffer
+// View name: schematic
+M6 (net1 net1 0 0) nch w=w6 l=l6
+M1a (net4 net6 net2 0) nch w=w1 l=l1
+M1b (Vout net3 net2 0) nch w=w1 l=l1
+M5 (net2 net1 0 0) nch w=w5 l=l5
+M3a (net4 net4 net5 net5) pch w=w3 l=l3
+M3b (Vout net4 net5 net5) pch w=w3 l=l3
+V0 (net5 0) vsource dc=vdd type=dc
+I9 (net5 net1) isource dc=Iref type=dc
+C1 (net6 0) capacitor c=30p
+C0 (Vout 0) capacitor c=10p
+IPRB0 (net3 Vout) iprobe
+R1 (net6 0) resistor r=Rdiv
+R0 (net5 net6) resistor r=Rdiv

@@ -1,0 +1,52 @@
+HEADER
+"PSFversion" "1.00"
+"simulator" "spectre"
+"version" "21.1.0.415.isr9"
+"date" "12:11:46 AM, Thur Dec 3, 2026"
+"design" "// Generated for: spectre"
+"analysis type" "info"
+"analysis name" "designParamVals"
+"analysis description" "Circuit Information"
+"xVecSorted" "unknown"
+"tolerance.relative" 0.00100000
+TYPE
+"top-level" STRUCT(
+"temp" FLOAT DOUBLE
+"tnom" FLOAT DOUBLE
+"temper" FLOAT DOUBLE
+"time" FLOAT DOUBLE
+"Rdiv" FLOAT DOUBLE
+"Vref" FLOAT DOUBLE
+"Iref" FLOAT DOUBLE
+"l1" FLOAT DOUBLE
+"l3" FLOAT DOUBLE
+"l5" FLOAT DOUBLE
+"l6" FLOAT DOUBLE
+"vdd" FLOAT DOUBLE
+"w1" FLOAT DOUBLE
+"w3" FLOAT DOUBLE
+"w5" FLOAT DOUBLE
+"w6" FLOAT DOUBLE
+) PROP(
+"key" "parameters"
+)
+VALUE
+"top-level" "top-level" (
+2.700000000000000e+01
+2.700000000000000e+01
+2.700000000000000e+01
+0.000000000000000e+00
+1.000000000000000e+05
+9.000000000000000e-01
+5.000000000000000e-05
+7.800000000000000e-07
+8.300000000000000e-07
+7.800000000000000e-07
+7.800000000000000e-07
+1.800000000000000e+00
+1.280000000000000e-05
+8.899999999999999e-05
+2.320000000000000e-05
+1.160000000000000e-05
+)
+END

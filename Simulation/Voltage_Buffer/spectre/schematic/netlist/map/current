@@ -1,0 +1,18 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "Voltage_Buffer"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/ecelrc/students/mgc2897/simulation/Voltage_Buffer/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "Analog_382m/Voltage_Buffer/schematic" "Voltage_Buffer" )
+ )
+( "Voltage_Buffer" "ihnl/cds0/map" )
+ )
