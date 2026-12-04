@@ -1,6 +1,6 @@
 \o Program:		@(#)$CDS: libManager version 6.1.8 - CAT37 06/21/2022 12:53 (cpgsrv12) $
 \o Sub version:		sub-version  s266 
-\o Arguments:		-unmapped -mpssession virtuoso2252758 -mpshost daisy.ece.utexas.edu 
+\o Arguments:		-unmapped -mpssession virtuoso2673266 -mpshost daisy.ece.utexas.edu 
 \o Working Directory:	daisy.ece.utexas.edu:/home/ecelrc/students/mgc2897/ECE382M/Analog_382m
 \o 64-bit offsets
 \o Qt version: 		5.9.1
@@ -13,15 +13,17 @@
 \o Library Manager customization server connected.
 \a nrResizeWindow(cdsLibManager list(8 31 1440 829))
 \a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libListBox->value = "analogLib"
+\a cdsLibManager->libLineEdit->value = "analogLib"
 \a nrSetWindowVisibility(cdsLibManager "hide")
 \a _lmgrCloseIconify("cdsLibManager" 1)
-\a nrSetWindowVisibility(cdsLibManager "show")
-\o MPS service: map window
 \a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->libListBox->value = "ahdlLib"
-\a cdsLibManager->libLineEdit->value = "ahdlLib"
-\a cdsLibManager->libListBox->value = "US_8ths"
-\a cdsLibManager->libLineEdit->value = "US_8ths"
+\a nrSetWindowVisibility(cdsLibManager "show")
+\a _lmgrCloseIconify("cdsLibManager" 0)
+\a nrResizeWindow(cdsLibManager list(8 63 1440 797))
+\a nrSetWindowVisibility(cdsLibManager "hide")
+\a _lmgrCloseIconify("cdsLibManager" 1)
+\a nrSetCurrentWindow(cdsLibManager)
 \o MPS service: shutdown
 \o libManager is exiting.
 \a exit(0)
