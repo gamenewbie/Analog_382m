@@ -1,13 +1,13 @@
 savedComponent = (let
-(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20 tmp21 tmp22 tmp23 tmp24 tmp25)
+(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20 tmp21 tmp22 tmp23 tmp24 tmp25 tmp26 tmp27 tmp28 tmp29 tmp30 tmp31 tmp32 tmp33 tmp34)
 (unless tmp1
 tmp1 = make_sevVariableStruct()
 )
 (unless tmp1
 tmp1 = (ncons nil)
 )
-tmp1->name = "Iref"
-tmp1->expression = "34u"
+tmp1->name = "w6"
+tmp1->expression = "11.6u"
 tmp1->index = 1
 (unless tmp2
 tmp2 = make_sevVariableStruct()
@@ -15,8 +15,8 @@ tmp2 = make_sevVariableStruct()
 (unless tmp2
 tmp2 = (ncons nil)
 )
-tmp2->name = "Period"
-tmp2->expression = "1u"
+tmp2->name = "l6"
+tmp2->expression = "780n"
 tmp2->index = 2
 (unless tmp3
 tmp3 = make_sevVariableStruct()
@@ -24,8 +24,8 @@ tmp3 = make_sevVariableStruct()
 (unless tmp3
 tmp3 = (ncons nil)
 )
-tmp3->name = "Delay"
-tmp3->expression = "0.5u"
+tmp3->name = "w1"
+tmp3->expression = "12.8u"
 tmp3->index = 3
 (unless tmp4
 tmp4 = make_sevVariableStruct()
@@ -33,8 +33,8 @@ tmp4 = make_sevVariableStruct()
 (unless tmp4
 tmp4 = (ncons nil)
 )
-tmp4->name = "Rtime"
-tmp4->expression = "10p"
+tmp4->name = "l1"
+tmp4->expression = "780n"
 tmp4->index = 4
 (unless tmp5
 tmp5 = make_sevVariableStruct()
@@ -42,8 +42,8 @@ tmp5 = make_sevVariableStruct()
 (unless tmp5
 tmp5 = (ncons nil)
 )
-tmp5->name = "Ftime"
-tmp5->expression = "10p"
+tmp5->name = "w5"
+tmp5->expression = "23.2u"
 tmp5->index = 5
 (unless tmp6
 tmp6 = make_sevVariableStruct()
@@ -51,8 +51,8 @@ tmp6 = make_sevVariableStruct()
 (unless tmp6
 tmp6 = (ncons nil)
 )
-tmp6->name = "PW"
-tmp6->expression = "500n"
+tmp6->name = "l5"
+tmp6->expression = "780n"
 tmp6->index = 6
 (unless tmp7
 tmp7 = make_sevVariableStruct()
@@ -60,8 +60,8 @@ tmp7 = make_sevVariableStruct()
 (unless tmp7
 tmp7 = (ncons nil)
 )
-tmp7->name = "Vcm"
-tmp7->expression = "0.9"
+tmp7->name = "w3"
+tmp7->expression = "89u"
 tmp7->index = 7
 (unless tmp8
 tmp8 = make_sevVariableStruct()
@@ -69,8 +69,8 @@ tmp8 = make_sevVariableStruct()
 (unless tmp8
 tmp8 = (ncons nil)
 )
-tmp8->name = "Vbias"
-tmp8->expression = "533.4m"
+tmp8->name = "l3"
+tmp8->expression = "830n"
 tmp8->index = 8
 (unless tmp9
 tmp9 = make_sevVariableStruct()
@@ -78,8 +78,8 @@ tmp9 = make_sevVariableStruct()
 (unless tmp9
 tmp9 = (ncons nil)
 )
-tmp9->name = "Vd"
-tmp9->expression = "0"
+tmp9->name = "Rdiv"
+tmp9->expression = "100k"
 tmp9->index = 9
 (unless tmp10
 tmp10 = make_sevVariableStruct()
@@ -87,8 +87,8 @@ tmp10 = make_sevVariableStruct()
 (unless tmp10
 tmp10 = (ncons nil)
 )
-tmp10->name = "Vdd"
-tmp10->expression = "1.8"
+tmp10->name = "Iref"
+tmp10->expression = "34u"
 tmp10->index = 10
 (unless tmp11
 tmp11 = make_sevVariableStruct()
@@ -96,8 +96,8 @@ tmp11 = make_sevVariableStruct()
 (unless tmp11
 tmp11 = (ncons nil)
 )
-tmp11->name = "W2"
-tmp11->expression = "65.45u"
+tmp11->name = "Period"
+tmp11->expression = "1u"
 tmp11->index = 11
 (unless tmp12
 tmp12 = make_sevVariableStruct()
@@ -105,8 +105,8 @@ tmp12 = make_sevVariableStruct()
 (unless tmp12
 tmp12 = (ncons nil)
 )
-tmp12->name = "L2"
-tmp12->expression = "270n"
+tmp12->name = "Delay"
+tmp12->expression = "0.5u"
 tmp12->index = 12
 (unless tmp13
 tmp13 = make_sevVariableStruct()
@@ -114,8 +114,8 @@ tmp13 = make_sevVariableStruct()
 (unless tmp13
 tmp13 = (ncons nil)
 )
-tmp13->name = "W3"
-tmp13->expression = "27.68u"
+tmp13->name = "Rtime"
+tmp13->expression = "10p"
 tmp13->index = 13
 (unless tmp14
 tmp14 = make_sevVariableStruct()
@@ -123,8 +123,8 @@ tmp14 = make_sevVariableStruct()
 (unless tmp14
 tmp14 = (ncons nil)
 )
-tmp14->name = "L3"
-tmp14->expression = "1.22u"
+tmp14->name = "Ftime"
+tmp14->expression = "10p"
 tmp14->index = 14
 (unless tmp15
 tmp15 = make_sevVariableStruct()
@@ -132,8 +132,8 @@ tmp15 = make_sevVariableStruct()
 (unless tmp15
 tmp15 = (ncons nil)
 )
-tmp15->name = "W5"
-tmp15->expression = "11u"
+tmp15->name = "PW"
+tmp15->expression = "500n"
 tmp15->index = 15
 (unless tmp16
 tmp16 = make_sevVariableStruct()
@@ -141,8 +141,8 @@ tmp16 = make_sevVariableStruct()
 (unless tmp16
 tmp16 = (ncons nil)
 )
-tmp16->name = "L5"
-tmp16->expression = "620n"
+tmp16->name = "Vcm"
+tmp16->expression = "0.9"
 tmp16->index = 16
 (unless tmp17
 tmp17 = make_sevVariableStruct()
@@ -150,8 +150,8 @@ tmp17 = make_sevVariableStruct()
 (unless tmp17
 tmp17 = (ncons nil)
 )
-tmp17->name = "W1"
-tmp17->expression = "86.09u"
+tmp17->name = "Vbias"
+tmp17->expression = "533.4m"
 tmp17->index = 17
 (unless tmp18
 tmp18 = make_sevVariableStruct()
@@ -159,8 +159,8 @@ tmp18 = make_sevVariableStruct()
 (unless tmp18
 tmp18 = (ncons nil)
 )
-tmp18->name = "L1"
-tmp18->expression = "1.22u"
+tmp18->name = "Vd"
+tmp18->expression = "0"
 tmp18->index = 18
 (unless tmp19
 tmp19 = make_sevVariableStruct()
@@ -168,8 +168,8 @@ tmp19 = make_sevVariableStruct()
 (unless tmp19
 tmp19 = (ncons nil)
 )
-tmp19->name = "W4"
-tmp19->expression = "19.414u"
+tmp19->name = "Vdd"
+tmp19->expression = "1.8"
 tmp19->index = 19
 (unless tmp20
 tmp20 = make_sevVariableStruct()
@@ -177,8 +177,8 @@ tmp20 = make_sevVariableStruct()
 (unless tmp20
 tmp20 = (ncons nil)
 )
-tmp20->name = "L4"
-tmp20->expression = "270n"
+tmp20->name = "W2"
+tmp20->expression = "65.45u"
 tmp20->index = 20
 (unless tmp21
 tmp21 = make_sevVariableStruct()
@@ -186,8 +186,8 @@ tmp21 = make_sevVariableStruct()
 (unless tmp21
 tmp21 = (ncons nil)
 )
-tmp21->name = "Cc"
-tmp21->expression = "0.8p"
+tmp21->name = "L2"
+tmp21->expression = "270n"
 tmp21->index = 21
 (unless tmp22
 tmp22 = make_sevVariableStruct()
@@ -195,8 +195,8 @@ tmp22 = make_sevVariableStruct()
 (unless tmp22
 tmp22 = (ncons nil)
 )
-tmp22->name = "Rs"
-tmp22->expression = "2371"
+tmp22->name = "W3"
+tmp22->expression = "27.68u"
 tmp22->index = 22
 (unless tmp23
 tmp23 = make_sevVariableStruct()
@@ -204,8 +204,8 @@ tmp23 = make_sevVariableStruct()
 (unless tmp23
 tmp23 = (ncons nil)
 )
-tmp23->name = "C1"
-tmp23->expression = "0.5p"
+tmp23->name = "L3"
+tmp23->expression = "1.22u"
 tmp23->index = 23
 (unless tmp24
 tmp24 = make_sevVariableStruct()
@@ -213,8 +213,8 @@ tmp24 = make_sevVariableStruct()
 (unless tmp24
 tmp24 = (ncons nil)
 )
-tmp24->name = "C2"
-tmp24->expression = "0.5p"
+tmp24->name = "W5"
+tmp24->expression = "11u"
 tmp24->index = 24
 (unless tmp25
 tmp25 = make_sevVariableStruct()
@@ -222,8 +222,89 @@ tmp25 = make_sevVariableStruct()
 (unless tmp25
 tmp25 = (ncons nil)
 )
-tmp25->name = "CL"
-tmp25->expression = "1p"
+tmp25->name = "L5"
+tmp25->expression = "620n"
 tmp25->index = 25
-list(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20 tmp21 tmp22 tmp23 tmp24 tmp25)
+(unless tmp26
+tmp26 = make_sevVariableStruct()
+)
+(unless tmp26
+tmp26 = (ncons nil)
+)
+tmp26->name = "W1"
+tmp26->expression = "86.09u"
+tmp26->index = 26
+(unless tmp27
+tmp27 = make_sevVariableStruct()
+)
+(unless tmp27
+tmp27 = (ncons nil)
+)
+tmp27->name = "L1"
+tmp27->expression = "1.22u"
+tmp27->index = 27
+(unless tmp28
+tmp28 = make_sevVariableStruct()
+)
+(unless tmp28
+tmp28 = (ncons nil)
+)
+tmp28->name = "W4"
+tmp28->expression = "19.414u"
+tmp28->index = 28
+(unless tmp29
+tmp29 = make_sevVariableStruct()
+)
+(unless tmp29
+tmp29 = (ncons nil)
+)
+tmp29->name = "L4"
+tmp29->expression = "270n"
+tmp29->index = 29
+(unless tmp30
+tmp30 = make_sevVariableStruct()
+)
+(unless tmp30
+tmp30 = (ncons nil)
+)
+tmp30->name = "Cc"
+tmp30->expression = "0.8p"
+tmp30->index = 30
+(unless tmp31
+tmp31 = make_sevVariableStruct()
+)
+(unless tmp31
+tmp31 = (ncons nil)
+)
+tmp31->name = "Rs"
+tmp31->expression = "2371"
+tmp31->index = 31
+(unless tmp32
+tmp32 = make_sevVariableStruct()
+)
+(unless tmp32
+tmp32 = (ncons nil)
+)
+tmp32->name = "C1"
+tmp32->expression = "0.5p"
+tmp32->index = 32
+(unless tmp33
+tmp33 = make_sevVariableStruct()
+)
+(unless tmp33
+tmp33 = (ncons nil)
+)
+tmp33->name = "C2"
+tmp33->expression = "0.5p"
+tmp33->index = 33
+(unless tmp34
+tmp34 = make_sevVariableStruct()
+)
+(unless tmp34
+tmp34 = (ncons nil)
+)
+tmp34->name = "CL"
+tmp34->expression = "1p"
+tmp34->index = 34
+list(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20 tmp21 tmp22 tmp23 tmp24 tmp25 tmp26 tmp27 tmp28 tmp29 tmp30 tmp31 tmp32 tmp33 tmp34)
 )
