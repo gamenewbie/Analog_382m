@@ -1,0 +1,133 @@
+'(nil version 1.0 bBox ((522 676) (1086 1264)))
+(unless printInfoDpl
+printInfoDpl = (ncons nil)
+)
+(unless printInfoDpl->expTable
+printInfoDpl->expTable = (ncons nil)
+)
+printInfoDpl->expTable->waves = (let
+(tmp1)
+tmp1 = nil
+list(tmp1)
+)
+printInfoDpl->expTable->origWaves = (let
+(tmp1)
+tmp1 = nil
+list(tmp1)
+)
+printInfoDpl->expTable->expressions = (let
+(tmp1)
+tmp1 = "OP(\"/V5\" \"??\")"
+list(tmp1)
+)
+printInfoDpl->expTable->aliases = (let
+(tmp1)
+tmp1 = "OP(\"/V5\" \"??\")"
+list(tmp1)
+)
+(unless printInfoDpl->optionDpl
+printInfoDpl->optionDpl = (ncons nil)
+)
+printInfoDpl->optionDpl->format = 'suffix
+printInfoDpl->optionDpl->numSigDigits = 4
+printInfoDpl->optionDpl->linLog = "Linear"
+printInfoDpl->optionDpl->from = nil
+printInfoDpl->optionDpl->to = nil
+printInfoDpl->optionDpl->step = nil
+(unless printInfoDpl->printOptions
+printInfoDpl->printOptions = (ncons nil)
+)
+printInfoDpl->printType = "simple wave"
+printInfoDpl->origStrList = (let
+(tmp1 tmp2 tmp3 tmp4)
+tmp1 = "signal            OP(\"/V5\" \"??\")"
+tmp2 = "i                  -203.6u          "
+tmp3 = "pwr                -366.5u          "
+tmp4 = "v                     1.8           "
+list(tmp1 tmp2 tmp3 tmp4)
+)
+printInfoDpl->title = nil
+printInfoDpl->xCol = nil
+printInfoDpl->width = 14
+printInfoDpl->numSpaces = 4
+printInfoDpl->noMerge = nil
+printInfoDpl->resultsDir = nil
+printInfoDpl->resultName = nil
+printInfoDpl->unitList = (let
+(tmp1 tmp2)
+tmp1 = ""
+tmp2 = ""
+list(tmp1 tmp2)
+)
+printInfoDpl->waveNameList = (let
+(tmp1 tmp2)
+tmp1 = "signal"
+tmp2 = "OP(\"/V5\" \"??\")"
+list(tmp1 tmp2)
+)
+(unless printInfoDpl->context
+printInfoDpl->context = (ncons nil)
+)
+printInfoDpl->context->runObjFile = "runObjFile"
+printInfoDpl->context->netlistDir = "/home/ecelrc/students/kz5348/simulation/DC_analysis_power/spectre/schematic/netlist"
+printInfoDpl->context->relativeDir = "/home/ecelrc/students/kz5348/simulation/DC_analysis_power/spectre"
+printInfoDpl->context->dataDir = "/home/ecelrc/students/kz5348/simulation/DC_analysis_power/spectre/schematic"
+(unless printInfoDpl->context->cache
+printInfoDpl->context->cache = (ncons nil)
+)
+printInfoDpl->context->cache->OP = (let
+(tmp1 tmp2)
+tmp1 = (let
+(tmp1 tmp2)
+tmp1 = (let
+(tmp1 tmp2 tmp3)
+tmp1 = "/V5"
+tmp2 = "??"
+tmp3 = "/home/ecelrc/students/kz5348/simulation/DC_analysis_power/spectre/schematic"
+list(tmp1 tmp2 tmp3)
+)
+tmp2 = nil
+list(tmp1 tmp2)
+)
+tmp2 = (let
+(tmp1 tmp2)
+tmp1 = 'time
+tmp2 = 1796504824
+list(tmp1 tmp2)
+)
+list(tmp1 tmp2)
+)
+printInfoDpl->context->cache->opPointDevices = (let
+(tmp1 tmp2 tmp3)
+tmp1 = (let
+(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20)
+tmp1 = "I0.R0"
+tmp2 = "I4.R0"
+tmp3 = "I1.I0"
+tmp4 = "I0.C1"
+tmp5 = "I0.M1b"
+tmp6 = "I0.M5"
+tmp7 = "I0.M3b"
+tmp8 = "V5"
+tmp9 = "I1.M6"
+tmp10 = "I4.C1"
+tmp11 = "I4.M2"
+tmp12 = "I0.M3a"
+tmp13 = "I0.M1a"
+tmp14 = "I4.M3b"
+tmp15 = "I4.M5"
+tmp16 = "I0.R1"
+tmp17 = "I4.M3a"
+tmp18 = "I4.M4"
+tmp19 = "I4.M1b"
+tmp20 = "I4.M1a"
+list(tmp1 tmp2 tmp3 tmp4 tmp5 tmp6 tmp7 tmp8 tmp9 tmp10 tmp11 tmp12 tmp13 tmp14 tmp15 tmp16 tmp17 tmp18 tmp19 tmp20)
+)
+tmp2 = 1796504824
+tmp3 = 'OP
+list(tmp1 tmp2 tmp3)
+)
+printInfoDpl->context->simData = nil
+printInfoDpl->context->simulator = "spectre"
+printInfoDpl->realExpList = nil
+printInfoDpl->saveLoadFile = "/home/ecelrc/students/kz5348/Analog_382m/Simulation/Analog_382m/DC_analysis_power/spectre/DC_Power_analysis/printSetup"
